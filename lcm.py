@@ -1,12 +1,15 @@
-import math
-n = int(input())
-m = int(input())
-print(math.lcm(n,m))
-lcm = 0
-i = 1
-while i>=0:
-    if i%n == 0 and i%m == 0:
-        lcm = i
-        break
-    i+=1
-print(lcm)
+#Find LCM:
+num1,num2=input("Enter the two number:").split()
+num1=int(num1)
+num2=int(num2)
+if num1>num2:
+  great=num1
+else:
+  great=num2
+flag=0
+while(flag==0):
+  if great%num1==0 and great%num2==0:
+    lcm=great
+    flag=1
+  great=great+1
+print("LCM of",num1,"and",num2,":",lcm)
